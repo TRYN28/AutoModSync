@@ -12,7 +12,8 @@
     "client": ["com.automodsync.loader.fabric.AutoModSyncFabricClient"]
   },
   "depends": {
-    "fabricloader": ">=0.16.0",
+    "fabricloader": ">=0.14.0",
+    "minecraft": "*",
     "java": ">=17"
   }
 }
