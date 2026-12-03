@@ -1,0 +1,12 @@
+name: AutoModSync
+version: 1.0.0
+main: com.automodsync.server.bukkit.AutoModSyncBukkitPlugin
+api-version: "1.20"
+description: Integración opcional de servidor para AutoModSync (Paper, Spigot, Mohist, Magma, Arclight, Banner).
+commands:
+  automodsync:
+    description: Muestra estado de plataforma híbrida y configuración de modpack.
+    permission: automodsync.admin
+permissions:
+  automodsync.admin:
+    default: op

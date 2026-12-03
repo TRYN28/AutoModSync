@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "quilt_loader": {
+    "group": "com.automodsync",
+    "id": "automodsync",
+    "version": "1.0.0",
+    "metadata": {
+      "name": "AutoModSync",
+      "description": "Sistema universal de sincronización automática de mods para Quilt.",
+      "license": "MIT"
+    },
+    "intermediate_mappings": "net.fabricmc:intermediary",
+    "entrypoints": {
+      "pre_launch": "com.automodsync.loader.quilt.AutoModSyncQuiltPreLaunch",
+      "init": "com.automodsync.loader.quilt.AutoModSyncQuiltInit"
+    },
+    "depends": [
+      {
+        "id": "quilt_loader",
+        "versions": ">=0.27.0"
+      }
+    ]
+  }
+}
